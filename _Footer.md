@@ -1,1 +1,1 @@
-![](https://2.bp.blogspot.com/-46PI9iS3J58/WJiG6Dh_gUI/AAAAAAAAY2I/pl5tSF0h5hUY0pHpHPbQ43ZlsdzHutK1gCLcB/s1920/screenlets-ubuntu.png)
+Contrairement aux idées reçues, il n’est pas indispensable de déployer de gros moyens financiers pour être bien référencé. En effet, le référencement c'est avant tout de l’optimisation de contenu, et donc du temps et de la rigueur.## __
