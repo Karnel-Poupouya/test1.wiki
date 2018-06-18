@@ -1,0 +1,6 @@
+Généralités sur le Logiciel Libre
+Au commencement de l'ère informatique, dans les années 60, un ordinateur était toujours livré avec le schéma de fonctionnement, tant matériel que logiciel. À cause des coûts élevés de l'ordinateur et des logiciels de base inclus avec ceux-ci, ces énormes machines étaient améliorées par leurs utilisateurs (des grandes entreprises). À l'époque, personne n'aurait eu l'idée d'être dépendant d'une autre entreprise pour la maintenance, autant matérielle que logicielle, des ordinateurs.
+
+Depuis, l'informatique a bien évolué et est utilisée par tout le monde. Les machines sont devenues plus petites et le matériel est désormais construit à la chaîne ; l'ordinateur a trouvé sa place à la maison.
+
+Contrairement aux grandes entreprises, les utilisateurs à la maison ne peuvent se permettre d'engager un programmeur pour améliorer leurs logiciels. Avec l'arrivée de l'ordinateur personnel, les entreprises spécialisées dans le développement de programmes informatiques ont connu un immense succès : ils vendent des produits aux utilisateurs à la maison, de même que le support technique de leurs produits.
