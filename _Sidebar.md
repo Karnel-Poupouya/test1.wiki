@@ -1,6 +1,4 @@
-GNU/Linux, Ubuntu, c'est quoi ?
-Nous savons maintenant ce qu'est un logiciel libre. Mais qu'est GNU/Linux ?
+DISTRIBUTION ROCKS
+Rocks est une distribution de grappe Linux open-source qui permet aux utilisateurs finaux de créer facilement des clusters de calcul, des points de terminaison de grille et des murs d'affichage en mosaïque de visualisation. Des centaines de chercheurs du monde entier ont utilisé Rocks pour déployer leur propre cluster (voir le Rocks Cluster Register ).
 
-GNU/Linux est un système d'exploitation libre. Un système d'exploitation est un ensemble de logiciels qui permettent à votre ordinateur de fonctionner.
-
-Ces logiciels concernent l'interface, le cœur de l'ordinateur, les périphériques, la gestion des ressources internes de la machine, les dialogues entre la machine et les utilisateurs,… On peut d'une certaine manière comparer un système d'exploitation à un orchestre : tous ces logiciels seraient les musiciens, chacun spécialisé sur un instrument spécifique, responsable de l'exécution de sa propre partition, et pour coordonner tout ce beau monde, un chef d'orchestre, le noyau, dans notre cas, le noyau Linux.![](http://www.webupd8.org/2017/02/screenlets-desktop-widgets-fixed-for.html)
+Depuis mai 2000, le groupe Rocks s'attaque aux difficultés de déploiement de grappes gérables. Nous avons été guidés par un seul objectif: rendre les grappes faciles. Par facile, nous entendons facile à déployer, gérer, mettre à niveau et mettre à l'échelle. Nous sommes guidés par cet objectif pour aider à fournir le pouvoir de calcul des clusters à un large éventail d'utilisateurs scientifiques. Il est clair que la mise à disposition de plates-formes informatiques parallèles stables et gérables pour un large éventail de scientifiques aidera énormément à améliorer l'état de l'art dans des outils parallèles.
